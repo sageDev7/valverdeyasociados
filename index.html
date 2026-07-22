@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="only light">
+  <title>Valverde & Asociados — Estudio Jurídico en Río Cuarto</title>
+  <meta name="description" content="Estudio jurídico con más de 40 años de trayectoria en Río Cuarto, Córdoba. Asesoramiento y representación jurídica integral a particulares, empresas e instituciones." />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" type="image/png" href="favicon.png" />
+</head>
+<body>
+
+<!-- ═══ NAV ═══════════════════════════════════════════════ -->
+<nav class="nav" id="navbar">
+  <a class="nav-logo" href="index.html">
+    <img src="logo.png" alt="Valverde & Asociados" />
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html" class="active">Inicio</a></li>
+    <li><a href="nosotros.html">Nosotros</a></li>
+    <li><a href="servicios.html">Servicios</a></li>
+    <li><a href="contacto.html">Contacto</a></li>
+  </ul>
+  <a href="https://wa.me/5493584862069" target="_blank" class="nav-wap">
+    <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.125.557 4.126 1.532 5.862L.054 23.617a.75.75 0 0 0 .905.93l5.985-1.562A11.952 11.952 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.9 0-3.68-.513-5.21-1.41l-.37-.22-3.861 1.008 1.027-3.75-.24-.39A9.955 9.955 0 0 1 2 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+    WhatsApp
+  </a>
+</nav>
+<button class="hamburger" onclick="toggleMenu()" aria-label="Menú">
+  <span></span><span></span><span></span>
+</button>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <img src="logo.png" class="mnav-logo" alt="Valverde & Asociados" />
+  <div class="mnav-divider"></div>
+  <a href="index.html" onclick="toggleMenu()">Inicio</a>
+  <a href="nosotros.html" onclick="toggleMenu()">Nosotros</a>
+  <a href="servicios.html" onclick="toggleMenu()">Servicios</a>
+  <a href="contacto.html" onclick="toggleMenu()">Contacto</a>
+  <a href="https://wa.me/5493584862069" target="_blank" class="btn-primary">Escribinos</a>
+</div>
+
+<!-- ═══ HERO — 100svh exacto, contenido centrado, foto de fondo ═══ -->
+<section class="hero">
+  <div class="hero-grain"></div>
+  <div class="hero-lines"></div>
+  <div class="hero-brand">
+    <span class="hero-seal">
+      <img src="logo.png" class="hero-logo" alt="Valverde & Asociados" />
+    </span>
+  </div>
+  <div class="hero-text">
+    <h1>Valverde &amp; Asociados</h1>
+    <p class="hero-sub">Más de 40 años de trayectoria en Río Cuarto, Córdoba, asesorando a particulares, empresas e instituciones.</p>
+    <div class="hero-ctas">
+      <a href="https://wa.me/5493584862069" target="_blank" class="btn-primary">Contáctenos</a>
+      <a href="servicios.html" class="btn-ghost">Ver servicios</a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ BARRA DE ESTADÍSTICAS ═══════════════════════════════ -->
+<section class="stats-band">
+  <div class="stats-bg"></div>
+  <div class="stats-tint"></div>
+  <div class="stat reveal">
+    <div class="stat-num"><span data-target="40" data-suffix="+">0</span></div>
+    <p class="stat-label">Años de trayectoria</p>
+  </div>
+  <div class="stat-sep"></div>
+  <div class="stat reveal">
+    <div class="stat-num"><span data-target="11" data-suffix="">0</span></div>
+    <p class="stat-label">Áreas de práctica</p>
+  </div>
+  <div class="stat-sep"></div>
+  <div class="stat reveal">
+    <div class="stat-num"><span data-target="3" data-suffix="">0</span></div>
+    <p class="stat-label">Vías de consulta</p>
+  </div>
+</section>
+
+<!-- ═══ QUIÉNES SOMOS PREVIEW ══════════════════════════════ (grain) -->
+<section class="intro">
+  <div class="reveal-left">
+    <p class="eyebrow">Quiénes somos</p>
+    <h2>Más de 40 años defendiendo sus derechos.</h2>
+  </div>
+  <div class="reveal-right">
+    <p class="lead">Somos Valverde &amp; Asociados, un estudio jurídico con amplia trayectoria en el rubro, que presta servicios a particulares, empresas, instituciones públicas, entre otros.</p>
+    <p class="lead" style="margin-top:16px;">Contamos con un equipo de trabajo profesional que se encarga de darle asesoría integral en cada caso que usted lo requiera.</p>
+    <a href="nosotros.html" class="btn-ghost">Conocer más</a>
+  </div>
+</section>
+
+<!-- ═══ SERVICIOS PREVIEW ══════════════════════════════════ -->
+<section class="services">
+  <div class="services-bg"></div>
+  <div class="services-tint"></div>
+  <div class="services-header reveal">
+    <p class="eyebrow">Áreas de práctica</p>
+    <h2>Asesoramiento y representación jurídica integral.</h2>
+  </div>
+  <div class="services-grid">
+    <div class="service-tile reveal">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="1"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/><line x1="3" y1="13" x2="21" y2="13"/></svg>
+      <span>Derecho Laboral</span>
+    </div>
+    <div class="service-tile reveal">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 18a8 8 0 0 1 16 0z"/><path d="M2 18h20"/><path d="M12 6v3"/></svg>
+      <span>ART y Enfermedades Profesionales</span>
+    </div>
+    <div class="service-tile reveal">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18"/><path d="M5 7h14"/><path d="M5 7l-3 6a3 3 0 0 0 6 0z"/><path d="M19 7l-3 6a3 3 0 0 0 6 0z"/><path d="M8 21h8"/></svg>
+      <span>Derecho Penal</span>
+    </div>
+    <div class="service-tile reveal">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="9" rx="1"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
+      <span>Delitos Complejos y Económicos</span>
+    </div>
+    <div class="service-tile reveal">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="13" rx="1"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/><path d="M9 10.5l1.8 1.8L15 8.5"/></svg>
+      <span>Delitos Informáticos y Ciberdelitos</span>
+    </div>
+    <div class="service-tile reveal">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9.5" r="2.2"/><path d="M2 21v-1.5A4.5 4.5 0 0 1 6.5 15h5A4.5 4.5 0 0 1 16 19.5V21"/><path d="M16.2 15.3a4 4 0 0 1 3.8 4v1.2"/></svg>
+      <span>Derecho de Familia</span>
+    </div>
+    <div class="service-tile reveal">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M3 13l1.5-4.5A2 2 0 0 1 6.4 7h11.2a2 2 0 0 1 1.9 1.5L21 13v5a1 1 0 0 1-1 1h-1a1 1 0 0 1-1-1v-1H6v1a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1z"/><circle cx="7.5" cy="17" r="1.4"/><circle cx="16.5" cy="17" r="1.4"/></svg>
+      <span>Accidentes de Tránsito</span>
+    </div>
+    <div class="service-tile reveal">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="1"/><line x1="8" y1="8" x2="16" y2="8"/><line x1="8" y1="12" x2="16" y2="12"/><line x1="8" y1="16" x2="13" y2="16"/></svg>
+      <span>Derecho Civil y Comercial</span>
+    </div>
+    <div class="service-tile reveal">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M6 4h9a3 3 0 0 1 3 3v13l-3-2-3 2-3-2-3 2V7a3 3 0 0 1 3-3z"/><line x1="9" y1="9" x2="15" y2="9"/><line x1="9" y1="13" x2="15" y2="13"/></svg>
+      <span>Sucesiones</span>
+    </div>
+    <div class="service-tile reveal">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v6c0 5-3.5 8-7 9-3.5-1-7-4-7-9V6z"/><line x1="12" y1="9" x2="12" y2="15"/><line x1="9" y1="12" x2="15" y2="12"/></svg>
+      <span>Amparos de Salud</span>
+    </div>
+    <div class="service-tile reveal">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9l8-5 8 5"/><path d="M5 9v11M9 9v11M15 9v11M19 9v11"/><path d="M3 20h18"/></svg>
+      <span>Asesoramiento a Empresas e Instituciones</span>
+    </div>
+  </div>
+  <div class="services-cta reveal">
+    <a href="servicios.html" class="btn-ghost-white">Ver todos los servicios</a>
+  </div>
+</section>
+
+<!-- ═══ FAQ ═════════════════════════════════════════════════ (grain) -->
+<section class="faq grain">
+  <div class="faq-inner">
+    <div class="faq-header reveal">
+      <p class="eyebrow">Preguntas frecuentes</p>
+      <h2>Antes de escribirnos.</h2>
+    </div>
+
+    <div class="faq-item reveal">
+      <div class="faq-q" onclick="toggleFaq(this)">
+        <p class="faq-q-text">¿Cómo puedo realizar una consulta?</p>
+        <span class="faq-icon"></span>
+      </div>
+      <div class="faq-a"><p>Puede escribirnos por WhatsApp, enviarnos un correo electrónico o visitarnos personalmente en nuestras oficinas de Río Cuarto.</p></div>
+    </div>
+
+    <div class="faq-item reveal">
+      <div class="faq-q" onclick="toggleFaq(this)">
+        <p class="faq-q-text">¿Atienden casos fuera de Río Cuarto?</p>
+        <span class="faq-icon"></span>
+      </div>
+      <div class="faq-a"><p>Sí. Atendemos a toda la provincia de Córdoba, tanto en el fuero provincial como federal, y realizamos defensas penales en la provincia de San Luis.</p></div>
+    </div>
+
+    <div class="faq-item reveal">
+      <div class="faq-q" onclick="toggleFaq(this)">
+        <p class="faq-q-text">¿A quién brindan servicios?</p>
+        <span class="faq-icon"></span>
+      </div>
+      <div class="faq-a"><p>A particulares, empresas e instituciones públicas y privadas, con asesoría integral en cada caso.</p></div>
+    </div>
+
+    <div class="faq-item reveal">
+      <div class="faq-q" onclick="toggleFaq(this)">
+        <p class="faq-q-text">¿Cuáles son sus áreas de práctica?</p>
+        <span class="faq-icon"></span>
+      </div>
+      <div class="faq-a"><p>Contamos con 11 áreas de práctica, entre ellas Derecho Laboral, Penal, de Familia, Civil y Comercial, Sucesiones y Amparos de Salud. Puede ver el detalle completo en la sección Servicios.</p></div>
+    </div>
+
+    <div class="faq-item reveal">
+      <div class="faq-q" onclick="toggleFaq(this)">
+        <p class="faq-q-text">¿Qué necesito para la primera consulta?</p>
+        <span class="faq-icon"></span>
+      </div>
+      <div class="faq-a"><p>Depende del caso. En la primera consulta le indicaremos qué documentación es necesaria para avanzar.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ CONTACTO PREVIEW ═══════════════════════════════════ -->
+<section class="contact-preview">
+  <div class="contact-bg"></div>
+  <div class="contact-tint"></div>
+  <div class="contact-preview-inner">
+    <h2 class="reveal">Contáctenos</h2>
+    <p class="lead reveal">Evacuamos consultas vía correo electrónico, videoconferencia o de manera presencial en nuestras oficinas.</p>
+
+    <div class="contact-modes reveal">
+      <div class="mode-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="1"/><path d="M3 6l9 7 9-7"/></svg>
+        <span>Correo Electrónico</span>
+      </div>
+      <div class="mode-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="13" height="12" rx="1"/><path d="M16 10l5-3v10l-5-3z"/></svg>
+        <span>Videoconferencia</span>
+      </div>
+      <div class="mode-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-5.5 7-11a7 7 0 0 0-14 0c0 5.5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+        <span>Presencial</span>
+      </div>
+    </div>
+
+    <div class="contact-grid reveal">
+      <div class="contact-item">
+        <p class="label">Dirección</p>
+        <p>Kowalk 46, Río Cuarto,<br>Córdoba (5800)</p>
+      </div>
+      <div class="contact-item">
+        <p class="label">E-mail</p>
+        <a href="mailto:estudio@valverdeyasociados.com">estudio@valverdeyasociados.com</a>
+      </div>
+      <div class="contact-item">
+        <p class="label">Teléfono</p>
+        <a href="tel:+543584628961">(0358) 4628961</a><br>
+        <a href="tel:+543584630343">(0358) 4630343</a>
+      </div>
+    </div>
+
+    <div class="contact-ctas reveal">
+      <a href="https://wa.me/5493584862069" target="_blank" class="btn-white">Escribir por WhatsApp</a>
+      <a href="contacto.html" class="btn-ghost-white">Ver página de contacto</a>
+    </div>
+  </div>
+
+  <div class="map-wrap">
+    <iframe src="https://www.google.com/maps?q=Kowalk+46,+R%C3%ADo+Cuarto,+C%C3%B3rdoba&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Ubicación Valverde & Asociados"></iframe>
+    <div class="map-card">
+      <p class="map-card-label">Nuestra ubicación</p>
+      <p>Kowalk 46, Río Cuarto, Córdoba (5800)</p>
+      <a href="https://www.google.com/maps/dir/?api=1&destination=Kowalk+46,+R%C3%ADo+Cuarto,+C%C3%B3rdoba" target="_blank">Cómo llegar →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ FOOTER ══════════════════════════════════════════════ -->
+<footer class="footer">
+  <div class="footer-top">
+    <div class="footer-brand">
+      <img src="logo.png" alt="Valverde & Asociados" />
+      <p class="footer-tagline">Asesoramiento y representación jurídica integral, con más de 40 años de trayectoria en Río Cuarto.</p>
+    </div>
+    <div class="footer-col">
+      <h5>Navegación</h5>
+      <a href="index.html">Inicio</a>
+      <a href="nosotros.html">Nosotros</a>
+      <a href="servicios.html">Servicios</a>
+      <a href="contacto.html">Contacto</a>
+    </div>
+    <div class="footer-col">
+      <h5>Contacto</h5>
+      <a href="https://wa.me/5493584862069" target="_blank">WhatsApp: 358 486-2069</a>
+      <a href="tel:+543584628961">(0358) 4628961</a>
+      <a href="mailto:estudio@valverdeyasociados.com">estudio@valverdeyasociados.com</a>
+      <p>Kowalk 46, Río Cuarto, Córdoba</p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 Valverde &amp; Asociados. Todos los derechos reservados.</span>
+    <span class="footer-credit">Desarrollado por <a href="https://instagram.com/sageedev" target="_blank">@sageeDev</a></span>
+  </div>
+</footer>
+
+<a href="https://wa.me/5493584862069" target="_blank" class="wap-float" aria-label="WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.125.557 4.126 1.532 5.862L.054 23.617a.75.75 0 0 0 .905.93l5.985-1.562A11.952 11.952 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.9 0-3.68-.513-5.21-1.41l-.37-.22-3.861 1.008 1.027-3.75-.24-.39A9.955 9.955 0 0 1 2 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+</a>
+
+<script src="main.js"></script>
+</body>
+</html>
